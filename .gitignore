@@ -1,0 +1,4 @@
+ffmpeg.exe
+*.pt
+yolo_alertas/
+__pycache__/
